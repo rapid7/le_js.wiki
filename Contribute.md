@@ -10,7 +10,7 @@ To contribute to the Logentries JS client library, you'll need to clone the repo
 
 ### Workflow
 
-To run the tests and compile-time type checks, run the main Ant task. You should get some output like this (if you don't have [Ivy](http://ant.apache.org/ivy/) or some of the transitive dependencies, it might take a little longer to download them):
+To run the tests with all compile-time type checks, run the main Ant task (`ant build`). You should get some output like this (if you don't have [Ivy](http://ant.apache.org/ivy/) or some of the transitive dependencies, it might take a little longer to download them):
 
 ```bash
 chris@think:~/le/jsclient$ ant
