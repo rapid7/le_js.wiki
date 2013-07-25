@@ -1,12 +1,14 @@
+### Prerequisites
+
+* JDK 7+
+* Ant 1.x
+* Ivy (automatically retrieves itself and dependencies if not present)
+
+### I'm impatient, let me do stuff:
+
 To contribute to the Logentries JS client library, you'll need to clone the repo:
 
 `git clone https://github.com/logentries/le_js.git`
-
-### Prerequisites
-
-* JDK 7
-* Ant 1.x
-* Ivy (automatically retrieves itself and dependencies if not present)
 
 ### Workflow
 
