@@ -10,6 +10,10 @@ To contribute to the Logentries JS client library, you'll need to clone the repo
 
 `git clone https://github.com/logentries/le_js.git`
 
+Run `ant test` regularly when hacking on the client libary (which lives in `src/le.js`, before you ask. Rinse and repeat until you have a discernible feature. Periodically run `ant build` to do some more intrusive type-checking, e.t.c.
+
+We love pull requests; hit us with them :)
+
 ### Workflow
 
 To run the tests with all compile-time type checks, run the main Ant task (`ant build`). You should get some output like this (if you don't have [Ivy](http://ant.apache.org/ivy/) or some of the transitive dependencies, you might be waiting a little longer while they download):
