@@ -8,6 +8,8 @@ To contribute to the Logentries JS client library, you'll need to clone the repo
 * Ant 1.x
 * Ivy (automatically retrieves itself and dependencies if not present)
 
+### Workflow
+
 To run the tests and compile-time type checks, run the main Ant task. You should get some output like this (if you don't have [Ivy](http://ant.apache.org/ivy/) or some of the transitive dependencies, it might take a little longer to download them):
 
 ```bash
