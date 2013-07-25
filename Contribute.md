@@ -84,3 +84,5 @@ BUILD SUCCESSFUL
 Total time: 3 seconds
 
 ```
+
+To speed up the feedback loop when developing, you can just run `ant test` to skip the compilation checks.
