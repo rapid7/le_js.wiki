@@ -93,7 +93,7 @@ Total time: 3 seconds
 
 ```
 
-The JavaScript client uses [dynjs](dynjs.org) for its unit tests.
+The JavaScript client uses [dynjs](http://dynjs.org) for its unit tests. We happen to think that Java 7 + InvokeDynamic interpreters are the future of in-process unit/integration tests.
 
 To speed up the feedback loop when developing, you might want to just run `ant test` to skip the compilation checks.
 
