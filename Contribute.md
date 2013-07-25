@@ -86,3 +86,5 @@ Total time: 3 seconds
 ```
 
 To speed up the feedback loop when developing, you can just run `ant test` to skip the compilation checks.
+
+Got a couple minutes to spare? Check out the current [issues list](https://github.com/logentries/le_js/issues?state=open)  :)
