@@ -10,7 +10,7 @@ To contribute to the Logentries JS client library, you'll need to clone the repo
 
 ### Workflow
 
-To run the tests with all compile-time type checks, run the main Ant task (`ant build`). You should get some output like this (if you don't have [Ivy](http://ant.apache.org/ivy/) or some of the transitive dependencies, it might take a little longer to download them):
+To run the tests with all compile-time type checks, run the main Ant task (`ant build`). You should get some output like this (if you don't have [Ivy](http://ant.apache.org/ivy/) or some of the transitive dependencies, you might be waiting a little longer while they download):
 
 ```bash
 chris@think:~/le/jsclient$ ant
@@ -92,6 +92,8 @@ BUILD SUCCESSFUL
 Total time: 3 seconds
 
 ```
+
+The JavaScript client uses [dynjs](dynjs.org) for its unit tests.
 
 To speed up the feedback loop when developing, you might want to just run `ant test` to skip the compilation checks.
 
