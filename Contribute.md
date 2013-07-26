@@ -4,15 +4,13 @@
 * Ant 1.x
 * Ivy (automatically retrieves itself and dependencies if not present)
 
-### I'm impatient, let me do stuff:
+### For the impatient
 
 To contribute to the Logentries JS client library, you'll need to clone the repo:
 
 `git clone https://github.com/logentries/le_js.git`
 
 Run `ant test` regularly when hacking on the client libary (which lives in `src/le.js`, before you ask. Rinse and repeat until you have a discernible feature. Periodically run `ant build` to do some more intrusive type-checking, e.t.c.
-
-We love pull requests; hit us with them :)
 
 ### Workflow
 
@@ -99,8 +97,8 @@ Total time: 3 seconds
 
 ```
 
-The JavaScript client uses [dynjs](http://dynjs.org) for its unit tests. We happen to think that Java 7 + InvokeDynamic interpreters are the future of in-process unit/integration tests.
+The JavaScript client uses [dynjs](http://dynjs.org) for its unit tests.
 
 To speed up the feedback loop when developing, you might want to just run `ant test` to skip the compilation checks.
 
-Got a couple minutes to spare? Check out the current [issues list](https://github.com/logentries/le_js/issues?state=open)  :)
+Got a couple minutes to spare? Check out the current [issues list](https://github.com/logentries/le_js/issues?state=open).
