@@ -1,5 +1,5 @@
 The client has been tested and verified to work on the following browser/OS combinations:
 
-| Browser | OS |
-| ------- | -- |
-| Chrome  | Linux |
+| Tables        | Are           | Cool  |
+| ------------- |:-------------:| -----:|
+| col 3 is      | right-aligned | $1600 |
