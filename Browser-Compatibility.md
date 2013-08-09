@@ -2,5 +2,6 @@ The client has been tested and verified to work on the following browser/OS comb
 
 | Browser        | Version           | OS  |
 | ------------- |:-------------:| -----:|
-| Chromium      | 25 | Linux |
+| Chrome      | 25 | Linux |
+| Chrome | 25 | Windows XP |
 | Firefox       | ? | Linux |
