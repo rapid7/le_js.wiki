@@ -22,3 +22,4 @@ var x = "logger";
 LE.log("Hello, ", x, " and some objects: ", 1); // Interpolation
 
 LE.log({hello: "logger!"}); // Object (gets logged as a key=value pair)
+```
