@@ -1,6 +1,6 @@
 The API is extremely simplistic, consisting of just two functions:
 
-## Init
+## init()
 
 You must call `init` to start logging. At a minimum you must specify a token, but you can also specify additional configuration options:
 
@@ -11,6 +11,14 @@ You must call `init` to start logging. At a minimum you must specify a token, bu
 | __ssl__      | Use SSL to send events. Defaults to `true` | `LE.init({token: 'some token', ssl: false})` |
 | __onerror__      | Log any uncaught JavaScript exceptions. This replaces the `window.onerror` handler, but if you've specified one already, it'll invoke that one *afterwards*. Defaults to `false`. |   `LE.init({token: 'some token', onerror: true})` |
 
-## Log
+## log()
 
-With `LE` configured, go log some events. `log` takes most of the [same arguments](https://developer.mozilla.org/en-US/docs/Web/API/console.log) as `console.log`
+With `LE` configured, go log some events. `log` takes most of the [same arguments](https://developer.mozilla.org/en-US/docs/Web/API/console.log) as `console.log`:
+
+```javascript
+LE.log("Hello, logger!"); // Simple string-literal
+
+var x = "logger";
+LE.log("Hello, ", x, " and some objects: ", 1); // Interpolation
+
+LE.log({hello: "logger!"}); // Object (gets logged as a key=value pair)
