@@ -2,7 +2,13 @@ The API is extremely simplistic, consisting of just two functions:
 
 ## init()
 
-You must call `init` to start logging. At a minimum you must specify a token, but you can also specify additional configuration options:
+You must call `init` to start logging. At a minimum you must specify a token:
+
+```javascript
+LE.init('YOUR-TOKEN');
+```
+
+but you can also change the default parameters:
 
 
 | Option        | Description           | Example  |
