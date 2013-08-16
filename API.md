@@ -9,7 +9,7 @@ You must call `init` to start logging. At a minimum you must specify a token, bu
 | ------------- | ------------- | ----- |
 | __token__      | __Mandatory__. The Logentries token to log to | `LE.init({token: 'some token'})` |
 | __ssl__      | Use SSL to send events. Defaults to `true` | `LE.init({token: 'some token', ssl: false})` |
-| __onerror__      | Log any uncaught JavaScript exceptions. This replaces the `window.onerror` handler, but if you've specified one already, it'll invoke that one *afterwards*. Defaults to `false`. |   `LE.init({token: 'some token', onerror: true})` |
+| __catchall__      | Log any uncaught JavaScript exceptions. This replaces the `window.onerror` handler, but if you've specified one already, it'll invoke that one *afterwards*. Defaults to `false`. |   `LE.init({token: 'some token', catchall: true})` |
 
 ## log()
 
