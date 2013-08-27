@@ -8,7 +8,7 @@ You must call `init` to set up the logger. At a minimum you must specify a token
 LE.init('YOUR-TOKEN');
 ```
 
-but you can also change the default parameters:
+you can also change the default parameters:
 
 
 | Option        | Description           | Example  |
