@@ -1,6 +1,8 @@
 The le.js API is designed to be simple but configurable; setup is typically a one-liner and if you know how to use the DOM `console`, logging is just as easy.
 
-## init()
+## Setup
+
+### init()
 
 You must call `init` to set up the logger. At a minimum you must specify a token:
 
@@ -42,9 +44,11 @@ You can choose to send this at the following frequencies:
 * `per-entry`: every time an event is logged
 * `never`: not at all
 
-## log()
+## Logging
 
 With `LE` configured, go log some events. `log` takes most of the [same arguments](https://developer.mozilla.org/en-US/docs/Web/API/console.log) as `console.log`:
+
+## log()
 
 ```javascript
 LE.log("Hello, logger!"); // Simple string-literal
