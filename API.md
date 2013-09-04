@@ -29,7 +29,12 @@ When logging on the web, you don't have any knowledge of the event-generators (b
 le.js optionally lets you log basic capabilities for the originating user-agent. The data will look something like this:
 
 ```javascript
-{agent: {name: "Mozilla/5.0 (Macintosh; U; Intel Mac OS X 10_5_4; en-us)"}
+{agent:
+  {name: "Mozilla/5.0 (Macintosh; U; Intel Mac OS X 10_5_4; en-us)",
+   width: 1024,
+   height: 768
+  }
+}
 ```
 
 ## log()
