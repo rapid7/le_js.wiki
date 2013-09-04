@@ -26,7 +26,11 @@ When logging on the web, you don't have any knowledge of the event-generators (b
 
 #### Page info
 
-le.js optionally lets you log basic capabilities for the originating user-agent, taking 
+le.js optionally lets you log basic capabilities for the originating user-agent. The data will look something like this:
+
+```javascript
+{agent: {name: "Mozilla/5.0 (Macintosh; U; Intel Mac OS X 10_5_4; en-us) AppleWebKit/528.4+ (KHTML, like Gecko) Version/4.0dp1 Safari/526.11.2"}
+```
 
 ## log()
 
