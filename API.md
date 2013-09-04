@@ -13,10 +13,10 @@ you can also change the default parameters:
 
 | Option        | Description           | Default |  Example  |
 | ------------- | ------------- | ---- | ----- |
-| __token__      | __Mandatory__. The Logentries token to log to | none | `LE.init('SOME-TOKEN')` `LE.init({token: 'SOME-TOKEN'})` |
-| __ssl__      | Use SSL/TLS to send events. | `true` | `LE.init({token: 'some token', ssl: false})` |
-| __catchall__      | Log any uncaught JavaScript exceptions. This replaces the `window.onerror` handler, but if you've specified one already, it'll invoke that one *afterwards*. | `false` | `LE.init({token: 'some token', catchall: true})` |
-| __trace__ | Adds a randomly generated identifier to differentiate log events sent from specific user agents. | `false` | foo |
+| __token__      | __Mandatory__. The Logentries token to log to | none | `LE.init('TOKEN')` `LE.init({token: 'TOKEN'})` |
+| __ssl__      | Use SSL/TLS to send events. | `true` | `LE.init({token: 'TOKEN', ssl: false})` |
+| __catchall__      | Log any uncaught JavaScript exceptions. This replaces the `window.onerror` handler, but if you've specified one already, it'll invoke that one *afterwards*. | `false` | `LE.init({token: 'TOKEN', catchall: true})` |
+| __trace__ | Adds a randomly generated identifier to differentiate log events sent from specific user agents. | `false` | `LE.init({token: 'TOKEN', trace: true})` |
 
 
 ## log()
