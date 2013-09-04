@@ -66,7 +66,7 @@ le.js supports the following methods to log events at different severity levels:
 * `warn`
 * `error`
 
-They otherwise behave exactly the same as `log()`:
+They otherwise behave exactly the same as [log()](./API#log):
 
 ```javascript
 LE.log("a LOG level event");
