@@ -2,7 +2,7 @@
 
 ### init()
 
-You must call `init` to set up the logger. At a minimum you must specify a token:
+You must call `init` to set up the _le.js_. At a minimum you must specify a token:
 
 ```javascript
 LE.init('YOUR-TOKEN');
@@ -26,7 +26,7 @@ When logging on the web, you don't have any knowledge of the event-generators (b
 
 #### Page info
 
-le.js optionally lets you log basic capabilities for the originating user-agent. The data sent will look something like this:
+_le.js_ optionally lets you log basic capabilities for the originating user-agent. The data sent will look something like this:
 
 ```javascript
 {
@@ -44,7 +44,7 @@ You can choose to send this at the following frequencies:
 
 ## Logging
 
-With le.js configured, go log some events. `log` takes most of the [same arguments](https://developer.mozilla.org/en-US/docs/Web/API/console.log) as `console.log`:
+With _le.js_ configured, go log some events. `log` takes most of the [same arguments](https://developer.mozilla.org/en-US/docs/Web/API/console.log) as `console.log`:
 
 ## log()
 
@@ -72,7 +72,7 @@ LE.log({nested:
 
 ### Log levels
 
-le.js supports the following methods to log events at different severity levels:
+_le.js_ supports the following methods to log events at different severity levels:
 
 * `log`
 * `info`
