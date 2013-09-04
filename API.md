@@ -22,6 +22,8 @@ you can also change the default parameters:
 
 #### Tracing
 
+TODO- document trace code in detail
+
 #### Page info
 
 ## log()
