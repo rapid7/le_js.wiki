@@ -55,6 +55,12 @@ var x = "logger";
 LE.log("Hello, ", x, " and some objects: ", 1); // Interpolation
 
 LE.log({hello: "logger!"}); // Object (gets logged as a key=value pair)
+
+// Some more complex objects
+LE.log({nested:
+    {object: [1,null],
+     key: undefined}
+}); // => nested.object.0=1,nested.object.1=null,nested.key=undefined
 ```
 
 ### Log levels
