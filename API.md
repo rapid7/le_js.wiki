@@ -16,7 +16,7 @@ you can also change the default parameters:
 | __token__      | __Mandatory__. The Logentries token identifier | N/A | `LE.init('TOKEN')` _or_  `LE.init({token: 'TOKEN'})` |
 | __ssl__      | Use SSL/TLS to send events | `true` | `LE.init({token: 'TOKEN', ssl: false})` |
 | __catchall__      | Log any uncaught JavaScript exceptions. This replaces the `window.onerror` handler, but if you've specified one already, it'll invoke that one *afterwards* | `false` | `LE.init({token: 'TOKEN', catchall: true})` |
-| __trace__ | Adds a randomly generated [trace code](./API#tracing) | `false` | `LE.init({token: 'TOKEN', trace: true})` |
+| __trace__ | Adds a randomly generated [trace code](./API#tracing) | `true` | `LE.init({token: 'TOKEN', trace: true})` |
 | __page_info__ | Append basic information about browser capabilities. Options are `never`, `per-page` and `per-entry`. See [page info](./API#page-info) | `'never'` | `LE.init({token: 'TOKEN', page_info: 'per-page'})` |
 | __print__ | Echo events to the screen via the `console` object. This will logged at the same level as the call to `LE`, e.g. `LE.warn` => `console.warn`. See [log levels](./API#log-levels) | `false` | `LE.init({token: 'TOKEN', print: true})` |
 
