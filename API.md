@@ -1,5 +1,3 @@
-The le.js API is designed to be simple but configurable; setup is typically a one-liner and if you know how to use the DOM `console`, logging is just as easy.
-
 ## Setup
 
 ### init()
