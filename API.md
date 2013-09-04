@@ -44,7 +44,7 @@ You can choose to send this at the following frequencies:
 
 ## Logging
 
-With `LE` configured, go log some events. `log` takes most of the [same arguments](https://developer.mozilla.org/en-US/docs/Web/API/console.log) as `console.log`:
+With le.js configured, go log some events. `log` takes most of the [same arguments](https://developer.mozilla.org/en-US/docs/Web/API/console.log) as `console.log`:
 
 ## log()
 
