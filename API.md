@@ -26,7 +26,7 @@ When logging on the web, you don't have any knowledge of the event-generators (b
 
 #### Page info
 
-le.js optionally lets you log basic capabilities for the originating user-agent. The data will look something like this:
+le.js optionally lets you log basic capabilities for the originating user-agent. The object sent will look something like this:
 
 ```javascript
 {
@@ -35,6 +35,12 @@ le.js optionally lets you log basic capabilities for the originating user-agent.
     screenHeight: 768
 }
 ```
+
+You can choose to send this at the following frequencies:
+
+* `per-page`: the first time an event is logged after a page refresh
+* `per-entry`: every time an event is logged
+* `never`: not at all
 
 ## log()
 
