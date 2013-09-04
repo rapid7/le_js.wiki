@@ -16,7 +16,7 @@ you can also change the default parameters:
 | __token__      | __Mandatory__. The Logentries token identifier | none | `LE.init('TOKEN')` `LE.init({token: 'TOKEN'})` |
 | __ssl__      | Use SSL/TLS to send events | `true` | `LE.init({token: 'TOKEN', ssl: false})` |
 | __catchall__      | Log any uncaught JavaScript exceptions. This replaces the `window.onerror` handler, but if you've specified one already, it'll invoke that one *afterwards* | `false` | `LE.init({token: 'TOKEN', catchall: true})` |
-| __trace__ | Adds a randomly generated [trace code](./API#Tracing). This lets you distinguish & search for log events sent from specific user agents | `false` | `LE.init({token: 'TOKEN', trace: true})` |
+| __trace__ | Adds a randomly generated [trace code](./API#tracing). This lets you distinguish & search for log events sent from specific user agents | `false` | `LE.init({token: 'TOKEN', trace: true})` |
 | __page_info__ | Append basic information about browser capabilities. | `'never'` | todo |
 | __print__ | Echo events to the screen via the `console` object. This will logged at the same level as the call to `LE`, e.g. `LE.warn` => `console.warn` | `false` | `LE.init({token: 'TOKEN', print: true})` |
 
