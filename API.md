@@ -26,6 +26,8 @@ When logging on the web, you don't have any knowledge of the event-generators (b
 
 #### Page info
 
+le.js optionally lets you log basic capabilities for the originating user-agent, taking 
+
 ## log()
 
 With `LE` configured, go log some events. `log` takes most of the [same arguments](https://developer.mozilla.org/en-US/docs/Web/API/console.log) as `console.log`:
