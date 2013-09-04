@@ -1,4 +1,4 @@
-* Get the latest build [here](https://github.com/logentries/le_js/tree/master/product). You probably want to use `le.min.js` in production.
+* Get the latest build [here](https://github.com/logentries/le_js/tree/master/product). You probably want to use __le.min.js__ in production.
 
 * Include the library in your page:
 
