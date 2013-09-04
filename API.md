@@ -56,12 +56,19 @@ LE.log("Hello, ", x, " and some objects: ", 1); // Interpolation
 
 LE.log({hello: "logger!"}); // Object (gets logged as a key=value pair)
 
-// Some more complex objects
+// An object with some nesting
 LE.log({nested:
     {object: [1,null],
      key: undefined}
-}); // => nested.object.0=1,nested.object.1=null,nested.key=undefined
+});
+// => nested.object.0=1,nested.object.1=null,nested.key=undefined
 ```
+
+### Format
+
+* Simple JS types: numbers, string literals and booleans are left untouched
+* `null` and `undefined` values will be explicitly printed as strings for clarity (unlike, say, `JSON.stringify()`)
+* Objects and arrays are 'flattened' to make them searchable; see the examples above
 
 ### Log levels
 
