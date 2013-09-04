@@ -56,3 +56,14 @@ LE.log("Hello, ", x, " and some objects: ", 1); // Interpolation
 
 LE.log({hello: "logger!"}); // Object (gets logged as a key=value pair)
 ```
+
+### Log levels
+
+le.js supports the following methods to log events at different severity levels:
+
+* `log`
+* `info`
+* `warn`
+* `error`
+
+They otherwise behave exactly the same as `log()`.
