@@ -10,7 +10,7 @@ To contribute to the Logentries JS client library, you'll need to clone the repo
 
 `git clone https://github.com/logentries/le_js.git`
 
-Run `ant test` regularly when hacking on the client libary (which lives in `src/le.js`). Rinse and repeat until you have a discernible feature. Periodically run `ant build` to do some more intrusive type-checking, e.t.c.
+Run `ant test` regularly when hacking on the client libary (which lives in [here](https://github.com/logentries/le_js/blob/master/src/le.js)). Rinse and repeat until you have a discernible feature. Periodically run `ant build` to do some more intrusive type-checking, e.t.c.
 
 ### Workflow
 
