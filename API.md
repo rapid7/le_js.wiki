@@ -66,7 +66,7 @@ LE.log({nested:
 
 ### Format
 
-* Simple JS types: numbers, string literals and booleans are left untouched
+* Simple JS types (numbers, string literals and booleans) are left untouched
 * `null` and `undefined` values will be explicitly printed as strings for clarity (unlike, say, `JSON.stringify()`)
 * Objects and arrays are 'flattened' to make them searchable; see the examples above
 
