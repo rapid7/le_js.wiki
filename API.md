@@ -2,7 +2,7 @@
 
 ### init()
 
-You must call `init` to set up the _le.js_. At a minimum you must specify a token:
+You must call `init` to set up _le.js_. At a minimum you must specify a token:
 
 ```javascript
 LE.init('YOUR-TOKEN');
