@@ -16,13 +16,13 @@ you can also change the default parameters:
 | __token__      | __Mandatory__. The Logentries token identifier | none | `LE.init('TOKEN')` `LE.init({token: 'TOKEN'})` |
 | __ssl__      | Use SSL/TLS to send events | `true` | `LE.init({token: 'TOKEN', ssl: false})` |
 | __catchall__      | Log any uncaught JavaScript exceptions. This replaces the `window.onerror` handler, but if you've specified one already, it'll invoke that one *afterwards* | `false` | `LE.init({token: 'TOKEN', catchall: true})` |
-| __trace__ | Adds a randomly generated [trace code](./API#tracing). This lets you distinguish & search for log events sent from specific user agents | `false` | `LE.init({token: 'TOKEN', trace: true})` |
+| __trace__ | Adds a randomly generated [trace code](./API#tracing) | `false` | `LE.init({token: 'TOKEN', trace: true})` |
 | __page_info__ | Append basic information about browser capabilities. | `'never'` | todo |
 | __print__ | Echo events to the screen via the `console` object. This will logged at the same level as the call to `LE`, e.g. `LE.warn` => `console.warn` | `false` | `LE.init({token: 'TOKEN', print: true})` |
 
 #### Tracing
 
-TODO- document trace code in detail
+When logging on the web, you don't have any knowledge of the event-generators (browsers!) ahead of time. This presents a problem: how do you group log events that originated from the same user, and how do you differentiate users? The `trace_code` option adds a unique string to each event, giving you a handle to search against in the (Logentries)[https://logentries.com/] dashboard.
 
 #### Page info
 
