@@ -26,7 +26,7 @@ When logging on the web, you don't have any knowledge of the event-generators (b
 
 #### Page info
 
-le.js optionally lets you log basic capabilities for the originating user-agent. The object sent will look something like this:
+le.js optionally lets you log basic capabilities for the originating user-agent. The data sent will look something like this:
 
 ```javascript
 {
