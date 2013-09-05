@@ -82,8 +82,8 @@ _le.js_ supports the following methods to log events at different severity level
 They otherwise behave exactly the same as [log()](./API#log):
 
 ```javascript
-LE.log("a LOG level event");
-LE.info("an INFO level event");
-LE.warn("a WARN level event");
-LE.error("an ERROR level event");
+LE.log("a LOG level event"); // will invoke console.log("a LOG level event");
+LE.info("an INFO level event"); // will invoke console.info("an INFO level event");
+LE.warn("a WARN level event"); // will invoke console.warn("a WARN level event");
+LE.error("an ERROR level event"); // will invoke console.error("an ERROR level event");
 ```
