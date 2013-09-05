@@ -22,7 +22,7 @@ you can also change the default parameters:
 
 #### Tracing
 
-When logging on the web, you don't have any knowledge of the event-generators (browsers!) ahead of time. This presents a problem: how do you group events that originated from the same user, and how do you differentiate users? The `trace_code` option adds a unique string to each event, giving you a handle to search against in the [Logentries](https://logentries.com/) dashboard.
+When logging on the web, you don't have any knowledge of the event-generators (browsers!) ahead of time. This presents a problem: how do you group events that originated from the same user-agent, and how do you differentiate users? The `trace_code` option adds a string that's unique to each user-agent, giving you a handle to search against in the [Logentries](https://logentries.com/) dashboard.
 
 #### Page info
 
