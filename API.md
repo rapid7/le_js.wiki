@@ -24,7 +24,7 @@ you can also change the default parameters:
 
 When logging on the web, you don't have any knowledge of the event-generators (browsers!) ahead of time. This presents a problem: how do you group events that originated from the same user-agent, and how do you differentiate users? Even if you have their IP address, that's not a strong guarantee of uniqueness.
 
-The `trace_code` option adds a string that's unique to each user-agent, giving you a handle to search against in the [Logentries](https://logentries.com/) dashboard. It's stored in a cookie to survive page refreshes, tabs being closed, e.t.c.
+The `trace_code` option adds a string that's unique to each user-agent, giving you a handle to search against in the [Logentries](https://logentries.com/) dashboard.
 
 #### Page info
 
