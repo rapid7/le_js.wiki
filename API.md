@@ -69,8 +69,17 @@ LE.log({nested:
 ### Format
 
 * Simple JS types (numbers, string literals and booleans) are left untouched
-* `null` and `undefined` values will be explicitly printed as strings for clarity (unlike, say, `JSON.stringify()`)
+* `undefined` values will be explicitly printed as strings for clarity (unlike, say, `JSON.stringify()`)
 * Objects and arrays are 'flattened' to make them searchable; see the examples above
+* Instead of failing on the client, cyclic objects are replaced with a placeholder so they can be serialized. For example:
+
+```javascript
+
+var x = {}
+x.y = x;
+
+LE.log(x) // => {y: '<?>'}
+```
 
 ### Log levels
 
