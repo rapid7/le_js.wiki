@@ -9,7 +9,7 @@
     <script src="/js/le.min.js"></script>
     <script>
       // Set up le.js
-      LE.init('YOUR-TOKEN');
+      LE.init('YOUR-LOG-TOKEN');
     </script>
   </head>
   ...
