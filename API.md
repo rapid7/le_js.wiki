@@ -5,7 +5,7 @@
 You must call `init` to set up _le.js_. At a minimum you must specify a token:
 
 ```javascript
-LE.init('YOUR-TOKEN');
+LE.init('YOUR-LOG-TOKEN');
 ```
 
 you can also change the default parameters:
