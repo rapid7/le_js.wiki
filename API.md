@@ -14,7 +14,7 @@ you can also change the default parameters:
 | Option        | Description           | Default |  Example  |
 | ------------- | ------------- | ---- | ----- |
 | __token__      | __Mandatory__. The Logentries log token | N/A | `LE.init('TOKEN')` _or_  `LE.init({token: 'TOKEN'})` |
-| __ssl__      | Use SSL/TLS to send events | `true` | `LE.init({token: 'TOKEN', ssl: false})` |
+| __ssl__      | Use SSL/TLS to [send events](./API#encryption) | `true` | `LE.init({token: 'TOKEN', ssl: false})` |
 | __catchall__      | Log any uncaught JavaScript exceptions. This replaces the `window.onerror` handler, but if you've specified one already, it'll invoke that one *afterwards* | `false` | `LE.init({token: 'TOKEN', catchall: true})` |
 | __trace__ | Adds a randomly generated [trace code](./API#tracing) | `true` | `LE.init({token: 'TOKEN', trace: true})` |
 | __page_info__ | Append basic information about browser capabilities. Options are `never`, `per-page` and `per-entry`. See [page info](./API#page-info) | `'never'` | `LE.init({token: 'TOKEN', page_info: 'per-page'})` |
@@ -29,6 +29,10 @@ The `trace_code` option adds a string that's unique to each user-agent, giving y
 #### Page info
 
 _le.js_ optionally lets you log basic capabilities for the originating user-agent. The data sent will look something like this:
+
+#### Encryption
+
+TODO
 
 ```javascript
 {
