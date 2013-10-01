@@ -32,7 +32,7 @@ _le.js_ optionally lets you log basic capabilities for the originating user-agen
 
 #### Encryption
 
-By default, le.js encrypts calls to the service with [TLS](http://en.wikipedia.org/wiki/Transport_Layer_Security). In certain versions of IE, log events are sent in the clear regardless of configuration due to the constraints of the [XDomainRequest](http://msdn.microsoft.com/en-us/library/ie/cc288060(v=vs.85).aspx) specification.
+By default, le.js encrypts calls to the service with [TLS](http://en.wikipedia.org/wiki/Transport_Layer_Security). In certain versions of IE, log events are sent in the clear regardless of configuration due to the constraints of the [XDomainRequest](http://blogs.msdn.com/b/ieinternals/archive/2010/05/13/xdomainrequest-restrictions-limitations-and-workarounds.aspx) specification.
 
 ```javascript
 {
