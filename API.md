@@ -26,13 +26,13 @@ When logging on the web, you don't have any knowledge of the event-generators (b
 
 The `trace_code` option adds a string that's unique to each user-agent, giving you a handle to search against in the [Logentries](https://logentries.com/) dashboard.
 
-#### Page info
-
-_le.js_ optionally lets you log basic capabilities for the originating user-agent. The data sent will look something like this:
-
 #### Encryption
 
 By default, le.js encrypts calls to the service with [TLS](http://en.wikipedia.org/wiki/Transport_Layer_Security). In certain versions of IE, log events are sent in the clear regardless of configuration due to the constraints of the [XDomainRequest](http://blogs.msdn.com/b/ieinternals/archive/2010/05/13/xdomainrequest-restrictions-limitations-and-workarounds.aspx) specification.
+
+#### Page info
+
+_le.js_ optionally lets you log basic capabilities for the originating user-agent. The data sent will look something like this:
 
 ```javascript
 {
