@@ -1,1 +1,13 @@
-TODO- document w/ sample project json & bower installation commands
+## Sample bower.json file
+```json
+{
+  "name": "my-project",
+  "version": "1.0.0",
+  "dependencies": {
+    "logentries": "*",
+  }
+}
+```
+
+run this to install:
+`bower install`
