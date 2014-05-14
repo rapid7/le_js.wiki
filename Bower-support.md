@@ -1,4 +1,6 @@
-**le.js** now has bower support. To include it in your project, update your `bower.json` file to include the **logentries** library:
+**le.js** now has bower support!
+
+To include it in your project, update your `bower.json` file to include the *logentries* library. Here's a minimal example:
 
 ```json
 {
