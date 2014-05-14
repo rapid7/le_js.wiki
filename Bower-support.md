@@ -1,13 +1,13 @@
-## Sample bower.json file
+**le.js** now has bower support. To include it in your project, update your `bower.json` file to include the **logentries** library:
+
 ```json
 {
   "name": "my-project",
   "version": "1.0.0",
   "dependencies": {
-    "logentries": "*",
+    "logentries": "*"
   }
 }
 ```
 
-run this to install:
-`bower install`
+Then run `bower install` and you're good to go!
