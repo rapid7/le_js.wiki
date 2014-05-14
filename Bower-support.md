@@ -1,6 +1,6 @@
 **le.js** now has [bower](http://bower.io) support!
 
-## Getting started
+### Getting started
 
 Installing le.js through Bower is simple. First, update your `bower.json` file to include the *logentries* library. Here's a minimal example:
 
