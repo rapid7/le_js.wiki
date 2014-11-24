@@ -2,7 +2,7 @@
 
 * Node.js + npm (0.10.x or greater)
 
-### For the impatient
+### Workflow
 
 To contribute to the Logentries JS client library, you'll need to clone the repo:
 
