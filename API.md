@@ -102,3 +102,26 @@ LE.info("an INFO level event");
 LE.warn("a WARN level event");
 LE.error("an ERROR level event");
 ```
+
+### Ad blockers
+
+If you find that the script or its requests are blocked by ad blockers, you can load the script from your own domain and proxy the requests (which look like `https://js.logentries.com/v1/logs/94e2188b-506a-40cd-8601-9be0f40ede27`) through your own domain as well, using the [LEENDPOINT global option](https://github.com/logentries/le_js/blob/master/product/le.js#L79). Here's how:
+
+```js
+window.LEENDPOINT = window.location.host + '/le/v1';  // in LE: _endpoint = (_SSL ? "https://" : "http://") + _endpoint + "/logs/" + _token;
+LE.init({ ...});
+```
+
+In your web server's config, you need to proxy `/le/...` to `js.logentries.com/...`. Here's an example for nginx:
+
+    # Proxy LogEntries - https://github.com/loggly/loggly-jslogger/issues/20
+    location /le/ {
+        rewrite ^/le/(.*)$ /$1 break;  # remove the '/le' part from the path, leaving /v1/logs/xxxxxxxx-xxxx-...
+        proxy_set_header Host js.logentries.com;
+        // unfortunately, none of the proxy headers are interpreted correctly
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $remote_addr;
+        proxy_pass https://js.logentries.com;
+    }
+
+Unfortunately, LogEntries doesn't parse the proxy headers correctly, and all logged data will appear as if it came from your proxy server. Vote for [issue #50](https://github.com/logentries/le_js/issues/50) to have this fixed.
