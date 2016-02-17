@@ -125,4 +125,29 @@ In your web server's config, you need to proxy `/le/...` to `js.logentries.com/.
         proxy_pass https://js.logentries.com;
     }
 
+Unfortunately, this endpoint used in the above example, 'js.logentries.com', sets the parameters as default and ignores any extra parameters parsed with the LE.init().
+
+To use these params, you should send the messages to 'webhook.logentries.com/noformat/logs'
+
+with this set up: 
+
+```js
+window.LEENDPOINT = window.location.host;  // in LE: _endpoint = (_SSL ? "https://" : "http://") + _endpoint + "/logs/" + _token;
+LE.init({ ...});
+```
+
+example for nginx:
+
+# Proxy LogEntries - https://github.com/loggly/loggly-jslogger/issues/20
+        location /le/ {
+                root /data/www;
+                rewrite ^/(.*)$ /$1 break;
+    # remove the '/le' part from the path, leaving /v1/logs/xxxxxxxx-xxxx-...
+                proxy_set_header Host webhook.logentries.com/noformat/logs;
+    # unfortunately, none of the proxy headers are interpreted correctly
+                proxy_set_header X-Real-IP $remote_addr;
+                proxy_set_header X-Forwarded-For $remote_addr;
+                proxy_pass http://webhook.logentries.com/noformat/logs;
+        }
+
 Unfortunately, LogEntries doesn't parse the proxy headers correctly, and all logged data will appear as if it came from your proxy server. Vote for [issue #50](https://github.com/logentries/le_js/issues/50) to have this fixed.
