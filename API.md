@@ -138,7 +138,7 @@ LE.init({ ...});
 
 example for nginx:
 
-# Proxy LogEntries - https://github.com/loggly/loggly-jslogger/issues/20
+     # Proxy LogEntries - https://github.com/loggly/loggly-jslogger/issues/20
         location /le/ {
                 root /data/www;
                 rewrite ^/(.*)$ /$1 break;
