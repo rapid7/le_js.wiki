@@ -115,7 +115,7 @@ LE.init({ ...});
 
 In your web server's config, you need to proxy `/le/...` to `js.logentries.com/...`. Here's an example for nginx:
 
-    # Proxy LogEntries - https://github.com/loggly/loggly-jslogger/issues/20
+    # Proxy Logentries
     location /le/ {
         rewrite ^/le/(.*)$ /$1 break;  # remove the '/le' part from the path, leaving /v1/logs/xxxxxxxx-xxxx-...
         proxy_set_header Host js.logentries.com;
@@ -138,7 +138,7 @@ LE.init({ ...});
 
 example for nginx:
 
-     # Proxy LogEntries - https://github.com/loggly/loggly-jslogger/issues/20
+     # Proxy Logentries
         location /le/ {
                 root /data/www;
                 rewrite ^/(.*)$ /$1 break;
